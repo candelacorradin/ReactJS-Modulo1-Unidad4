@@ -21,13 +21,13 @@ Proyecto desarrollado con React y Vite. Renderiza un conjunto de tarjetas de pre
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/[TU-USUARIO]/[NOMBRE-DEL-REPO].git
+  git clone https://github.com/candelacorradin/ReactJS-Modulo1-Unidad4
 ```
 
 Entrar a la carpeta del proyecto e instalar dependencias:
 
 ```bash
-cd [NOMBRE-DEL-REPO]
+cd ReactJS-Modulo1-Unidad4
 npm install
 ```
 
